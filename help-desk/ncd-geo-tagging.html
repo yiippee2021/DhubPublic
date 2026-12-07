@@ -3,17 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NCD Geo-Tagging of Your Housing Society | D-HUB Group</title>
-<meta name="description" content="Step-by-step procedure for geo-tagging your Co-operative Housing Society under the National Cooperative Database (NCD), in English, Marathi, Hindi, Urdu and Roman Urdu.">
+<title>NCD Geo-Tagging of Housing Societies: Step-by-Step Guide with Screenshots | D-HUB Group</title>
+<meta name="description" content="How to geo-tag your Co-operative Housing Society in the NCD GeoTag app: official download links, install guide and step-by-step screenshots in English, Marathi, Hindi, Roman Hindi, Urdu and Roman Urdu.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://www.dhubgroup.in/help-desk/ncd-geo-tagging.html">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.dhubgroup.in/help-desk/ncd-geo-tagging.html">
-<meta property="og:title" content="NCD Geo-Tagging of Your Housing Society | D-HUB Group">
-<meta property="og:description" content="Step-by-step procedure for geo-tagging your Co-operative Housing Society under the National Cooperative Database (NCD).">
+<meta property="og:title" content="NCD Geo-Tagging of Housing Societies: Step-by-Step Guide with Screenshots | D-HUB Group">
+<meta property="og:description" content="How to geo-tag your Co-operative Housing Society in the NCD GeoTag app: official download links, install guide and step-by-step screenshots in English, Marathi, Hindi, Roman Hindi, Urdu and Roman Urdu.">
 <meta property="og:image" content="https://www.dhubgroup.in/assets/og-share.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../assets/logo.png" type="image/png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "How to geo-tag your Co-operative Housing Society in the NCD GeoTag app", "description": "How to geo-tag your Co-operative Housing Society in the NCD GeoTag app: official download links, install guide and step-by-step screenshots in English, Marathi, Hindi, Roman Hindi, Urdu and Roman Urdu.", "tool": [{"@type": "HowToTool", "name": "Android smartphone or iPhone with GPS and internet"}], "step": [{"@type": "HowToStep", "name": "Open the app and choose your user type", "text": "Open NCD GeoTag and choose “Cooperative Society”."}, {"@type": "HowToStep", "name": "Sign in", "text": "Enter the mobile number registered on the NCD portal and the verification code shown on the screen, tap Continue, then verify with the OTP."}, {"@type": "HowToStep", "name": "Find your society", "text": "Search by society name or NCD ID. The list can be narrowed by PIN code. Select your society and tap Continue. If your society is not listed, the app asks you to contact the District Registrar of Cooperative Societies (DRCS) of your district to upload its details on the NCD portal."}, {"@type": "HowToStep", "name": "Confirm that the society is functional", "text": "Answer “Is the Society Functional?”. If you choose No, pick the reason: Non Functional, Wrong Entry, Duplicate Entry, Not Exist or Other."}, {"@type": "HowToStep", "name": "Mark the exact location on the map", "text": "Stand at the society premises with GPS ON. The app shows your current location: tap on the map to adjust the pin to the exact spot. Latitude and Longitude appear below the map."}, {"@type": "HowToStep", "name": "Take the site photograph and submit", "text": "Tap “Tap to Capture Photograph” and photograph the society with its name board clearly visible. Tick the certification that the details are correct, then tap Submit."}, {"@type": "HowToStep", "name": "Check the confirmation and track the status", "text": "A “Success!” screen shows the date and time. Under “Submitted Data” you can see whether the request is Pending, Approved or Rejected, and open View Details."}]}</script>
 <link rel="stylesheet" href="../css/style.css?v=20">
 <style>
 .desk-nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;padding:12px 16px;background:#eef3f6;border-bottom:1px solid #d7e1e8}
@@ -49,6 +50,32 @@
 .cta-box p{color:#dce6ec;margin:0 0 14px}
 .btn-light{background:#fff;color:#0b3d5c;border:1px solid #fff}
 .btn-light:hover{background:#eef3f6;color:#0b3d5c}
+.play-row{display:flex;flex-wrap:wrap;gap:12px}
+.geo-sub{margin:26px 0 10px;padding-top:6px;border-top:1px solid var(--colour-border)}
+.geo-note{margin:0 0 16px;font-size:14px}
+.geo-list{padding-left:22px;margin:0 0 14px}
+.geo-steps{list-style:none;padding:0;margin:0 0 16px;display:grid;gap:14px;counter-reset:step}
+.geo-panel .geo-steps{padding:0}
+.geo-steps>li{counter-increment:step;display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;border:1px solid var(--colour-border);border-radius:var(--radius);padding:14px;margin:0;background:var(--colour-bg)}
+.geo-shots{display:flex;gap:10px;max-width:100%}
+.geo-shots img{flex:0 1 auto;min-width:0;max-width:100%;height:auto;border:1px solid var(--colour-border);border-radius:12px;background:#fff}
+.geo-step-text{flex:1 1 240px;min-width:0}
+.geo-step-text h4{margin:0 0 6px;font-size:16px;color:var(--colour-primary-dark)}
+.geo-step-text h4::before{content:counter(step) ". ";color:#8f6410}
+.geo-step-text p{margin:0}
+.geo-source{font-size:14px;color:var(--colour-muted)}
+.geo-help{font-size:14px}
+.geo-views{text-align:center;color:var(--colour-muted);font-size:14px;margin:0 0 28px}
+.store-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.store-card{border:1px solid var(--colour-border);border-radius:var(--radius);padding:16px;display:flex;flex-direction:column;align-items:center;gap:10px;background:#fff}
+.store-qr{width:160px;height:160px;max-width:100%;background:#fff;border:1px solid var(--colour-border);border-radius:10px;padding:6px}
+.store-cap{margin:0;font-size:13px;color:var(--colour-muted);text-align:center}
+.geo-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.geo-copied{font-size:13px;color:#1b6b3a}
+.share-card{display:flex;flex-wrap:wrap;gap:18px;align-items:center}
+.share-card p{margin:0;flex:1 1 240px}
+.geo-download p a,.geo-note a,.share-card a{text-decoration:underline}
+#procedure-title{scroll-margin-top:110px}
 </style>
 </head>
 <body>
@@ -93,7 +120,7 @@
     <p class="lang-line">Society Help Desk &middot; Geo-tagging</p>
     <p class="lang-line marathi">जिओ-टॅगिंग &middot; जियो-टैगिंग &middot; جیو ٹیگنگ</p>
     <h1>NCD Geo-Tagging of Your Housing Society</h1>
-    <p class="subtitle">Step-by-step procedure for the National Cooperative Database (NCD) geo-tagging of Co-operative Housing Societies. Choose your language below.</p>
+    <p class="subtitle">Official download links, install guide and step-by-step screenshots for the National Cooperative Database (NCD) geo-tagging of Co-operative Housing Societies, in six languages.</p>
   </div>
 </section>
 
@@ -102,7 +129,9 @@
 
     <div class="geo-card geo-download" aria-labelledby="download-title">
       <h2 id="download-title">Download the NCD GeoTag app</h2>
-      <p><strong>Android:</strong></p>
+      <p class="geo-source">Links and instructions below follow the official NCD page of the Ministry of Cooperation, Government of India: <a href="https://www.cooperatives.gov.in/ncd-geotag-app" target="_blank" rel="noopener">cooperatives.gov.in/ncd-geotag-app</a>. Download the app only from the official portal.</p>
+      <div class="store-grid">
+      <div class="store-card">
       <a class="play-btn" href="https://play.google.com/store/apps/details?id=com.bisagn.ncdgeotag" target="_blank" rel="noopener">
         <svg class="play-icon" viewBox="0 0 48 48" width="40" height="40" aria-hidden="true" focusable="false">
           <circle cx="24" cy="24" r="24" fill="#c8952e"/>
@@ -113,9 +142,28 @@
         </svg>
         <span class="play-text"><small>Download for Android</small><strong>NCD GeoTag on Google Play</strong></span>
       </a>
-      <p><strong>iPhone:</strong> check the authorised iOS application on the official portal of the Ministry of Cooperation.</p>
-      <p><strong>Video guide:</strong> <a href="https://www.youtube.com/watch?v=4a0g7udsy_s" target="_blank" rel="noopener">Watch the geo-tagging walkthrough on YouTube</a></p>
-      <p><strong>Official NCD portal:</strong> <a href="https://cooperatives.gov.in" target="_blank" rel="noopener">cooperatives.gov.in</a> (Ministry of Cooperation, Government of India)</p>
+      <img class="store-qr" src="../assets/geotag/qr-android.svg" width="160" height="160" alt="QR code: download NCD GeoTag for Android" loading="lazy">
+      <p class="store-cap">Scan with your Android phone</p>
+      </div>
+      <div class="store-card">
+      <a class="play-btn" href="https://testflight.apple.com/join/qDen6uFz" target="_blank" rel="noopener">
+        <svg class="play-icon" viewBox="0 0 48 48" width="40" height="40" aria-hidden="true" focusable="false">
+          <circle cx="24" cy="24" r="24" fill="#c8952e"/>
+          <rect x="16" y="9" width="16" height="30" rx="3.5" fill="none" stroke="#0b3d5c" stroke-width="2.2"/>
+          <path d="M24 17v11m-4-4l4 4 4-4" stroke="#0b3d5c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          <path d="M21.5 34.5h5" stroke="#0b3d5c" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <span class="play-text"><small>Download for iPhone</small><strong>NCD GeoTag on TestFlight</strong></span>
+      </a>
+      <img class="store-qr" src="../assets/geotag/qr-ios.svg" width="160" height="160" alt="QR code: download NCD GeoTag for iPhone (TestFlight)" loading="lazy">
+      <p class="store-cap">Scan with your iPhone</p>
+      </div>
+      </div>
+      <p class="geo-source">The portal describes the app as meant for authorised NCD field users. Use the mobile number registered on the NCD portal to log in.</p>
+      <p><strong>Video guide:</strong> <a href="https://www.youtube.com/watch?v=4a0g7udsy_s" target="_blank" rel="noopener">Watch a video walkthrough on YouTube</a> (external link)</p>
+      <p><strong>Official sites:</strong> <a href="https://www.cooperatives.gov.in/" target="_blank" rel="noopener">National Cooperative Database portal</a> &middot; <a href="https://www.cooperation.gov.in/" target="_blank" rel="noopener">Ministry of Cooperation</a> &middot; <a href="https://crcs.gov.in/" target="_blank" rel="noopener">Central Registrar of Cooperative Societies</a></p>
+      <p class="geo-help"><strong>NCD Helpdesk:</strong> NCD Division, 9th Floor, Tower E, World Trade Center, Nauroji Nagar, New Delhi &ndash; 110029 &middot; E-mail: ncd.dpt-coop@gov.in (as shown on the portal)</p>
+      <div class="note-box"><strong>About this page.</strong> D-HUB Project Management Consultancy is a private consultancy and is not part of the Government. This page explains the official steps in plain language for housing societies. The official source is the NCD portal. This page follows the portal's NCD GeoTag page as published (shown there as last updated 07 December 2026).</div>
     </div>
 
     <div class="geo-card" aria-labelledby="procedure-title">
@@ -124,6 +172,7 @@
         <button type="button" role="tab" id="tab-en" class="geo-tab is-active" aria-controls="panel-en" aria-selected="true" tabindex="0" lang="en">English</button>
         <button type="button" role="tab" id="tab-mr" class="geo-tab" aria-controls="panel-mr" aria-selected="false" tabindex="-1" lang="mr">मराठी</button>
         <button type="button" role="tab" id="tab-hi" class="geo-tab" aria-controls="panel-hi" aria-selected="false" tabindex="-1" lang="hi">हिन्दी</button>
+        <button type="button" role="tab" id="tab-rh" class="geo-tab" aria-controls="panel-rh" aria-selected="false" tabindex="-1" lang="hi-Latn">Roman Hindi</button>
         <button type="button" role="tab" id="tab-ur" class="geo-tab" aria-controls="panel-ur" aria-selected="false" tabindex="-1" lang="ur">اردو</button>
         <button type="button" role="tab" id="tab-roman" class="geo-tab" aria-controls="panel-roman" aria-selected="false" tabindex="-1" lang="ur-Latn">Roman Urdu</button>
       </div>
@@ -132,12 +181,32 @@
         <p>Under the National Cooperative Database (NCD) initiative of the Government, all Co-operative Housing Societies are requested to complete the geo-tagging of their society as soon as possible.</p>
         <p>Managing Committee members should follow these steps:</p>
         <ol>
-          <li><strong>Download the NCD GeoTag app.</strong> Android users can download it from the link above. iPhone users should check the authorised iOS application on the official portal of the Ministry of Cooperation.</li>
+          <li><strong>Download the NCD GeoTag app.</strong> Android users can download it from the link above. iPhone users can use the iPhone button above (the link given on the official NCD portal).</li>
           <li><strong>Log in.</strong> Select <em>Co-operative Society</em> as the User Type. Enter the mobile number registered on the NCD portal. Log in with the OTP.</li>
           <li><strong>Select your society and capture the location.</strong> Search for your society's name in the app. Be physically present on the society premises with the mobile GPS switched ON. Capture a photograph with the Latitude, Longitude and Time Stamp, following the app's instructions. The society's name board must be clearly visible in the photograph. If the app does not show your society's name, send the full registered name, e-mail ID, registered mobile number and PIN code to the concerned authority for technical correction.</li>
           <li><strong>Verify and submit.</strong> After checking all the details, click the Submit button. The information goes to the Government authority for verification and approval.</li>
         </ol>
         <p>All Managing Committees are requested to complete this process on priority. For any technical problem or procedural guidance during geo-tagging, please contact us.</p>
+        <h3 class="geo-sub">Install the app (official instructions)</h3>
+        <p><strong>Your phone needs:</strong></p>
+        <ul class="geo-list"><li>An Android smartphone or an iPhone</li><li>Android 6.0 or above (iPhone: the portal says all versions are compatible)</li><li>An active internet connection</li><li>GPS / Location Services turned on</li><li>Enough free storage space</li></ul>
+        <ol class="geo-list"><li>Tap the Android or iPhone download button at the top of this page. These are the same links given on the official NCD portal.</li><li>Android: the link opens the app page (Google Play). Tap Install. If your phone downloads an APK file instead, open it from the Downloads folder, allow “Unknown Sources” only if your phone asks, and tap Install.</li><li>iPhone: the portal gives a TestFlight link. Open it on your iPhone and follow Apple&#x27;s prompts. TestFlight may need to be installed first.</li><li>When asked, allow the permissions: Location (GPS), and Camera and Storage if required. The app needs them to work.</li><li>The NCD GeoTag icon appears on your phone. Tap it to open the app.</li></ol>
+        <h3 class="geo-sub">Step by step: what you will see in the app</h3>
+        <div class="note-box geo-note">These screens are from the Ministry of Cooperation&#x27;s NCD GeoTag user manual (Version 1.0, July 2026) and show sample (test) records. The manual is the edition for multi-state cooperative societies and national federations, so the screens for your housing society may differ slightly. If your screen is different, follow the app and contact us.</div>
+        <ol class="geo-steps">
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-1-user-type.jpg" width="591" height="624" style="width:284px" alt="Open the app and choose your user type" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>Open the app and choose your user type</h4><p>Open NCD GeoTag and choose “Cooperative Society”.</p></div></li>
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-2-sign-in.jpg" width="281" height="624" style="width:135px" alt="Sign in" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>Sign in</h4><p>Enter the mobile number registered on the NCD portal and the verification code shown on the screen, tap Continue, then verify with the OTP.</p></div></li>
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-3-find-society.jpg" width="281" height="624" style="width:135px" alt="Find your society" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>Find your society</h4><p>Search by society name or NCD ID. The list can be narrowed by PIN code. Select your society and tap Continue. If your society is not listed, the app asks you to contact the District Registrar of Cooperative Societies (DRCS) of your district to upload its details on the NCD portal.</p></div></li>
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-4-functional.jpg" width="389" height="624" style="width:187px" alt="Confirm that the society is functional" loading="lazy" decoding="async"><img src="../assets/geotag/geotag-5-reason.jpg" width="281" height="624" style="width:135px" alt="Confirm that the society is functional (2)" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>Confirm that the society is functional</h4><p>Answer “Is the Society Functional?”. If you choose No, pick the reason: Non Functional, Wrong Entry, Duplicate Entry, Not Exist or Other.</p></div></li>
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-6-map.jpg" width="281" height="624" style="width:135px" alt="Mark the exact location on the map" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>Mark the exact location on the map</h4><p>Stand at the society premises with GPS ON. The app shows your current location: tap on the map to adjust the pin to the exact spot. Latitude and Longitude appear below the map.</p></div></li>
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-7-photo.jpg" width="267" height="597" style="width:134px" alt="Take the site photograph and submit" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>Take the site photograph and submit</h4><p>Tap “Tap to Capture Photograph” and photograph the society with its name board clearly visible. Tick the certification that the details are correct, then tap Submit.</p></div></li>
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-8-success.jpg" width="281" height="624" style="width:135px" alt="Check the confirmation and track the status" loading="lazy" decoding="async"><img src="../assets/geotag/geotag-9-submitted.jpg" width="281" height="624" style="width:135px" alt="Check the confirmation and track the status (2)" loading="lazy" decoding="async"><img src="../assets/geotag/geotag-10-details.jpg" width="281" height="624" style="width:135px" alt="Check the confirmation and track the status (3)" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>Check the confirmation and track the status</h4><p>A “Success!” screen shows the date and time. Under “Submitted Data” you can see whether the request is Pending, Approved or Rejected, and open View Details.</p></div></li>
+        </ol>
+        <p>Keep ready: the registered mobile number, your society&#x27;s registered name (or NCD ID) and PIN code.</p>
+        <h3 class="geo-sub">Important notes (from the official portal)</h3>
+        <ul class="geo-list"><li>Turn Location (GPS) ON before using the app.</li><li>Use the app only at the actual location of the society, so that the geo-tag is accurate.</li><li>A stable internet connection is recommended while submitting.</li><li>Download the app only from the official NCD portal (cooperatives.gov.in). The portal describes it as meant for authorised NCD field users.</li><li>To get the geo-location approved, log in with the mobile number registered on the NCD portal.</li></ul>
+        <p>Need help? For technical assistance contact the NCD Helpdesk or your State/UT Nodal Officer, or contact D-HUB.</p>
+        <p class="geo-actions"><a class="btn btn-outline-dark" href="https://wa.me/?text=NCD%20geo-tagging%20of%20Co-operative%20Housing%20Societies%3A%20step-by-step%20guide%20with%20screenshots%20%28English%2C%20Marathi%2C%20Hindi%2C%20Urdu%29%20https%3A//www.dhubgroup.in/help-desk/ncd-geo-tagging.html%23english" target="_blank" rel="noopener">Share this guide on WhatsApp</a> <button type="button" class="btn btn-outline-dark geo-copy" data-hash="english" data-done="Link copied">Copy link to this language</button> <span class="geo-copied" role="status" aria-live="polite"></span></p>
         <p><em>Information by: D-HUB Project Management Consultancy</em></p>
       </section>
 
@@ -146,12 +215,32 @@
         <p>सरकारच्या राष्ट्रीय सहकारी डेटाबेस (NCD) उपक्रमांतर्गत सर्व सहकारी गृहनिर्माण संस्थांनी आपल्या संस्थेचे जिओ-टॅगिंग लवकरात लवकर पूर्ण करावे, अशी विनंती आहे.</p>
         <p>व्यवस्थापकीय समितीच्या सदस्यांनी खालील पायऱ्या पाळाव्यात:</p>
         <ol>
-          <li><strong>NCD GeoTag अॅप डाउनलोड करा.</strong> अँड्रॉइड वापरकर्ते वरील लिंकवरून अॅप डाउनलोड करू शकतात. आयफोन वापरकर्त्यांनी सहकार मंत्रालयाच्या अधिकृत पोर्टलवर अधिकृत iOS अॅप तपासावे.</li>
+          <li><strong>NCD GeoTag अॅप डाउनलोड करा.</strong> अँड्रॉइड वापरकर्ते वरील लिंकवरून अॅप डाउनलोड करू शकतात. आयफोन वापरकर्ते वरील आयफोन बटण वापरू शकतात (अधिकृत NCD पोर्टलवर दिलेली लिंक).</li>
           <li><strong>लॉगिन करा.</strong> वापरकर्ता प्रकार (User Type) मध्ये <em>Co-operative Society</em> निवडा. NCD पोर्टलवर नोंदणीकृत मोबाइल क्रमांक टाका. OTP द्वारे लॉगिन करा.</li>
           <li><strong>संस्था निवडा आणि स्थान नोंदवा.</strong> अॅपमध्ये आपल्या संस्थेचे नाव शोधा. संस्थेच्या आवारात प्रत्यक्ष उपस्थित राहून मोबाइलचा GPS चालू ठेवा. अॅपच्या सूचनेनुसार अक्षांश, रेखांश आणि टाइम स्टॅम्पसह छायाचित्र घ्या. छायाचित्रात संस्थेच्या नावाचा फलक स्पष्ट दिसला पाहिजे. अॅपमध्ये संस्थेचे नाव दिसत नसेल, तर पूर्ण नोंदणीकृत नाव, ई-मेल आयडी, नोंदणीकृत मोबाइल क्रमांक आणि पिन कोड संबंधित अधिकाऱ्यांना तांत्रिक दुरुस्तीसाठी द्या.</li>
           <li><strong>तपासा आणि सबमिट करा.</strong> सर्व तपशील तपासून Submit बटणावर क्लिक करा. सबमिट केलेली माहिती शासकीय प्राधिकरणाच्या पडताळणी आणि मंजुरीसाठी पाठवली जाईल.</li>
         </ol>
         <p>सर्व गृहनिर्माण संस्थांच्या व्यवस्थापकीय समित्यांना ही प्रक्रिया प्राधान्याने पूर्ण करण्याची विनंती आहे. जिओ-टॅगिंग दरम्यान तांत्रिक अडचण किंवा प्रक्रियात्मक मार्गदर्शनासाठी आमच्याशी संपर्क साधा.</p>
+        <h3 class="geo-sub">अॅप इन्स्टॉल करा (अधिकृत सूचना)</h3>
+        <p><strong>आपल्या फोनला हे हवे:</strong></p>
+        <ul class="geo-list"><li>अँड्रॉइड स्मार्टफोन किंवा आयफोन</li><li>अँड्रॉइड 6.0 किंवा त्यापुढील आवृत्ती (आयफोन: पोर्टलनुसार सर्व आवृत्त्या चालतात)</li><li>चालू इंटरनेट कनेक्शन</li><li>GPS / लोकेशन सेवा चालू</li><li>पुरेशी मोकळी स्टोरेज जागा</li></ul>
+        <ol class="geo-list"><li>या पानावरील वरच्या भागातील अँड्रॉइड किंवा आयफोन डाउनलोड बटण दाबा. हीच लिंक अधिकृत NCD पोर्टलवर दिलेली आहे.</li><li>अँड्रॉइड: लिंक अॅपचे पान (Google Play) उघडते; Install दाबा. फोनने त्याऐवजी APK फाइल डाउनलोड केली, तर ती Downloads फोल्डरमधून उघडा, फोनने विचारल्यासच “Unknown Sources” ची परवानगी द्या आणि Install दाबा.</li><li>आयफोन: पोर्टलवर TestFlight लिंक दिली आहे. ती आपल्या आयफोनवर उघडा आणि Apple च्या सूचनांचे पालन करा. आधी TestFlight इन्स्टॉल करावे लागू शकते.</li><li>विचारल्यावर परवानग्या द्या: Location (GPS), तसेच गरज असल्यास Camera आणि Storage. अॅप चालण्यासाठी त्या आवश्यक आहेत.</li><li>फोनवर NCD GeoTag चे आयकॉन दिसेल. अॅप उघडण्यासाठी त्यावर टॅप करा.</li></ol>
+        <h3 class="geo-sub">टप्प्याटप्प्याने: अॅपमध्ये काय दिसेल</h3>
+        <div class="note-box geo-note">ही स्क्रीन सहकार मंत्रालयाच्या NCD GeoTag वापरकर्ता पुस्तिकेतील (आवृत्ती 1.0, जुलै 2026) असून नमुना (चाचणी) नोंदी दर्शवतात. ही पुस्तिका बहु-राज्य सहकारी संस्था आणि राष्ट्रीय महासंघांसाठीची आवृत्ती आहे, त्यामुळे आपल्या गृहनिर्माण संस्थेसाठीच्या स्क्रीन थोड्या वेगळ्या असू शकतात. आपली स्क्रीन वेगळी दिसल्यास अॅपमधील सूचना पाळा आणि आमच्याशी संपर्क साधा.</div>
+        <ol class="geo-steps">
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-1-user-type.jpg" width="591" height="624" style="width:284px" alt="अॅप उघडा आणि वापरकर्ता प्रकार निवडा" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>अॅप उघडा आणि वापरकर्ता प्रकार निवडा</h4><p>NCD GeoTag उघडा आणि “Cooperative Society” निवडा.</p></div></li>
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-2-sign-in.jpg" width="281" height="624" style="width:135px" alt="साइन इन करा" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>साइन इन करा</h4><p>NCD पोर्टलवर नोंदणीकृत मोबाइल क्रमांक आणि स्क्रीनवर दिसणारा व्हेरिफिकेशन कोड टाका, Continue दाबा आणि OTP ने पडताळणी करा.</p></div></li>
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-3-find-society.jpg" width="281" height="624" style="width:135px" alt="आपली संस्था शोधा" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>आपली संस्था शोधा</h4><p>संस्थेच्या नावाने किंवा NCD ID ने शोधा. यादी पिन कोडनुसार कमी करता येते. आपली संस्था निवडून Continue दाबा. संस्था यादीत नसल्यास, तिचे तपशील NCD पोर्टलवर अपलोड करण्यासाठी आपल्या जिल्ह्याच्या जिल्हा सहकारी संस्था निबंधकांशी (DRCS) संपर्क साधण्यास अॅप सांगते.</p></div></li>
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-4-functional.jpg" width="389" height="624" style="width:187px" alt="संस्था कार्यरत आहे का ते निश्चित करा" loading="lazy" decoding="async"><img src="../assets/geotag/geotag-5-reason.jpg" width="281" height="624" style="width:135px" alt="संस्था कार्यरत आहे का ते निश्चित करा (2)" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>संस्था कार्यरत आहे का ते निश्चित करा</h4><p>“Is the Society Functional?” ला उत्तर द्या. नाही निवडल्यास कारण निवडा: Non Functional, Wrong Entry, Duplicate Entry, Not Exist किंवा Other.</p></div></li>
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-6-map.jpg" width="281" height="624" style="width:135px" alt="नकाशावर अचूक स्थान चिन्हांकित करा" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>नकाशावर अचूक स्थान चिन्हांकित करा</h4><p>संस्थेच्या आवारात GPS चालू ठेवून उभे राहा. अॅप तुमचे सध्याचे स्थान दाखवते; नकाशावर टॅप करून पिन अचूक जागी न्या. नकाशाखाली अक्षांश (Latitude) आणि रेखांश (Longitude) दिसतात.</p></div></li>
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-7-photo.jpg" width="267" height="597" style="width:134px" alt="जागेचे छायाचित्र घ्या आणि सबमिट करा" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>जागेचे छायाचित्र घ्या आणि सबमिट करा</h4><p>“Tap to Capture Photograph” दाबून संस्थेचे छायाचित्र घ्या; नावाचा फलक स्पष्ट दिसला पाहिजे. तपशील बरोबर असल्याचे प्रमाणित करणारा चौकोन टिक करा आणि Submit दाबा.</p></div></li>
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-8-success.jpg" width="281" height="624" style="width:135px" alt="पुष्टी तपासा आणि स्थिती पाहा" loading="lazy" decoding="async"><img src="../assets/geotag/geotag-9-submitted.jpg" width="281" height="624" style="width:135px" alt="पुष्टी तपासा आणि स्थिती पाहा (2)" loading="lazy" decoding="async"><img src="../assets/geotag/geotag-10-details.jpg" width="281" height="624" style="width:135px" alt="पुष्टी तपासा आणि स्थिती पाहा (3)" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>पुष्टी तपासा आणि स्थिती पाहा</h4><p>“Success!” स्क्रीनवर तारीख आणि वेळ दिसते. “Submitted Data” मध्ये विनंती Pending, Approved की Rejected आहे ते पाहता येते; View Details मध्ये तपशील उघडतात.</p></div></li>
+        </ol>
+        <p>तयार ठेवा: नोंदणीकृत मोबाइल क्रमांक, संस्थेचे नोंदणीकृत नाव (किंवा NCD ID) आणि पिन कोड.</p>
+        <h3 class="geo-sub">महत्त्वाच्या सूचना (अधिकृत पोर्टलनुसार)</h3>
+        <ul class="geo-list"><li>अॅप वापरण्यापूर्वी Location (GPS) चालू करा.</li><li>जिओ-टॅग अचूक होण्यासाठी अॅप फक्त संस्थेच्या प्रत्यक्ष ठिकाणी वापरा.</li><li>सबमिट करताना स्थिर इंटरनेट कनेक्शन असावे.</li><li>अॅप फक्त अधिकृत NCD पोर्टलवरून (cooperatives.gov.in) डाउनलोड करा. पोर्टल हे अॅप अधिकृत NCD क्षेत्रीय वापरकर्त्यांसाठी असल्याचे सांगते.</li><li>जिओ-लोकेशनच्या मंजुरीसाठी NCD पोर्टलवर नोंदणीकृत मोबाइल क्रमांकानेच लॉगिन करा.</li></ul>
+        <p>मदत हवी आहे? तांत्रिक सहाय्यासाठी NCD हेल्पडेस्क किंवा आपल्या राज्य/केंद्रशासित प्रदेशाच्या नोडल अधिकाऱ्याशी संपर्क साधा, किंवा D-HUB शी संपर्क साधा.</p>
+        <p class="geo-actions"><a class="btn btn-outline-dark" href="https://wa.me/?text=%E0%A4%B8%E0%A4%B9%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%97%E0%A5%83%E0%A4%B9%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%A3%20%E0%A4%B8%E0%A4%82%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A4%BE%E0%A4%82%E0%A4%9A%E0%A5%87%20NCD%20%E0%A4%9C%E0%A4%BF%E0%A4%93-%E0%A4%9F%E0%A5%85%E0%A4%97%E0%A4%BF%E0%A4%82%E0%A4%97%3A%20%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%A8%E0%A4%B6%E0%A5%89%E0%A4%9F%E0%A4%B8%E0%A4%B9%20%E0%A4%9F%E0%A4%AA%E0%A5%8D%E0%A4%AA%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%9F%E0%A4%AA%E0%A5%8D%E0%A4%AA%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A8%E0%A5%87%20%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A4%A8%20https%3A//www.dhubgroup.in/help-desk/ncd-geo-tagging.html%23marathi" target="_blank" rel="noopener">हे मार्गदर्शन WhatsApp वर शेअर करा</a> <button type="button" class="btn btn-outline-dark geo-copy" data-hash="marathi" data-done="लिंक कॉपी झाली">या भाषेची लिंक कॉपी करा</button> <span class="geo-copied" role="status" aria-live="polite"></span></p>
         <p><em>माहिती दिली: D-HUB Project Management Consultancy</em></p>
       </section>
 
@@ -160,13 +249,67 @@
         <p>सरकार की राष्ट्रीय सहकारी डेटाबेस (NCD) पहल के तहत सभी सहकारी आवास सोसाइटियों से अनुरोध है कि वे अपनी सोसाइटी की जियो-टैगिंग जल्द से जल्द पूरी करें।</p>
         <p>प्रबंध समिति के सदस्य नीचे दिए गए चरणों का पालन करें:</p>
         <ol>
-          <li><strong>NCD GeoTag ऐप डाउनलोड करें।</strong> एंड्रॉइड उपयोगकर्ता ऊपर दिए गए लिंक से ऐप डाउनलोड करें। iPhone उपयोगकर्ता सहकारिता मंत्रालय के आधिकारिक पोर्टल पर अधिकृत iOS ऐप की जाँच करें।</li>
+          <li><strong>NCD GeoTag ऐप डाउनलोड करें।</strong> एंड्रॉइड उपयोगकर्ता ऊपर दिए गए लिंक से ऐप डाउनलोड करें। iPhone उपयोगकर्ता ऊपर दिया गया iPhone बटन इस्तेमाल करें (आधिकारिक NCD पोर्टल पर दी गई लिंक)।</li>
           <li><strong>लॉगिन करें।</strong> यूज़र टाइप में <em>Co-operative Society</em> चुनें। NCD पोर्टल पर पंजीकृत मोबाइल नंबर दर्ज करें। OTP से लॉगिन करें।</li>
           <li><strong>सोसाइटी चुनें और लोकेशन कैप्चर करें।</strong> ऐप में अपनी सोसाइटी का नाम खोजें। सोसाइटी परिसर में स्वयं उपस्थित रहकर मोबाइल का GPS चालू रखें। ऐप के निर्देशों के अनुसार अक्षांश, देशांतर और टाइम स्टैम्प के साथ फोटो लें। फोटो में सोसाइटी के नाम का बोर्ड साफ़ दिखना चाहिए। यदि ऐप में सोसाइटी का नाम न मिले, तो पूरा पंजीकृत नाम, ई-मेल आईडी, पंजीकृत मोबाइल नंबर और पिन कोड तकनीकी सुधार के लिए संबंधित प्राधिकारी को दें।</li>
           <li><strong>जाँचें और सबमिट करें।</strong> सभी विवरण जाँचकर Submit बटन दबाएँ। जमा की गई जानकारी सरकारी प्राधिकारी के सत्यापन और अनुमोदन के लिए भेजी जाएगी।</li>
         </ol>
         <p>सभी सोसाइटियों की प्रबंध समितियों से अनुरोध है कि इस प्रक्रिया को प्राथमिकता से पूरा करें। जियो-टैगिंग के दौरान किसी तकनीकी समस्या या प्रक्रिया संबंधी मार्गदर्शन के लिए हमसे संपर्क करें।</p>
+        <h3 class="geo-sub">ऐप इंस्टॉल करें (आधिकारिक निर्देश)</h3>
+        <p><strong>आपके फ़ोन में ये होना चाहिए:</strong></p>
+        <ul class="geo-list"><li>एंड्रॉइड स्मार्टफ़ोन या iPhone</li><li>एंड्रॉइड 6.0 या उससे ऊपर (iPhone: पोर्टल के अनुसार सभी संस्करण चलते हैं)</li><li>चालू इंटरनेट कनेक्शन</li><li>GPS / लोकेशन सर्विस चालू</li><li>पर्याप्त खाली स्टोरेज</li></ul>
+        <ol class="geo-list"><li>इस पेज के ऊपर दिया गया एंड्रॉइड या iPhone डाउनलोड बटन दबाएँ। यही लिंक आधिकारिक NCD पोर्टल पर दिए गए हैं।</li><li>एंड्रॉइड: लिंक ऐप का पेज (Google Play) खोलता है; Install दबाएँ। अगर फ़ोन APK फ़ाइल डाउनलोड करे, तो उसे Downloads फ़ोल्डर से खोलें, फ़ोन पूछे तभी “Unknown Sources” की अनुमति दें और Install दबाएँ।</li><li>iPhone: पोर्टल पर TestFlight लिंक दिया है। उसे अपने iPhone पर खोलें और Apple के निर्देशों का पालन करें। पहले TestFlight इंस्टॉल करना पड़ सकता है।</li><li>पूछे जाने पर अनुमतियाँ दें: Location (GPS), और ज़रूरत हो तो Camera व Storage। ऐप के चलने के लिए ये ज़रूरी हैं।</li><li>फ़ोन पर NCD GeoTag का आइकन दिखेगा। ऐप खोलने के लिए उस पर टैप करें।</li></ol>
+        <h3 class="geo-sub">चरण-दर-चरण: ऐप में आपको क्या दिखेगा</h3>
+        <div class="note-box geo-note">ये स्क्रीन सहकारिता मंत्रालय की NCD GeoTag यूज़र मैनुअल (संस्करण 1.0, जुलाई 2026) से हैं और नमूना (टेस्ट) रिकॉर्ड दिखाती हैं। यह मैनुअल बहु-राज्य सहकारी समितियों और राष्ट्रीय महासंघों के लिए है, इसलिए आपकी हाउसिंग सोसाइटी की स्क्रीन थोड़ी अलग हो सकती है। आपकी स्क्रीन अलग दिखे तो ऐप के निर्देश मानें और हमसे संपर्क करें।</div>
+        <ol class="geo-steps">
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-1-user-type.jpg" width="591" height="624" style="width:284px" alt="ऐप खोलें और यूज़र टाइप चुनें" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>ऐप खोलें और यूज़र टाइप चुनें</h4><p>NCD GeoTag खोलें और “Cooperative Society” चुनें।</p></div></li>
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-2-sign-in.jpg" width="281" height="624" style="width:135px" alt="साइन इन करें" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>साइन इन करें</h4><p>NCD पोर्टल पर पंजीकृत मोबाइल नंबर और स्क्रीन पर दिखने वाला वेरिफ़िकेशन कोड दर्ज करें, Continue दबाएँ और OTP से सत्यापन करें।</p></div></li>
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-3-find-society.jpg" width="281" height="624" style="width:135px" alt="अपनी सोसाइटी खोजें" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>अपनी सोसाइटी खोजें</h4><p>सोसाइटी के नाम या NCD ID से खोजें। सूची को पिन कोड से सीमित किया जा सकता है। अपनी सोसाइटी चुनकर Continue दबाएँ। सोसाइटी सूची में न हो, तो ऐप अपने ज़िले के सहकारी समितियों के ज़िला रजिस्ट्रार (DRCS) से संपर्क करने को कहता है, ताकि उसका विवरण NCD पोर्टल पर अपलोड हो सके।</p></div></li>
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-4-functional.jpg" width="389" height="624" style="width:187px" alt="पुष्टि करें कि सोसाइटी चालू है" loading="lazy" decoding="async"><img src="../assets/geotag/geotag-5-reason.jpg" width="281" height="624" style="width:135px" alt="पुष्टि करें कि सोसाइटी चालू है (2)" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>पुष्टि करें कि सोसाइटी चालू है</h4><p>“Is the Society Functional?” का उत्तर दें। No चुनने पर कारण चुनें: Non Functional, Wrong Entry, Duplicate Entry, Not Exist या Other।</p></div></li>
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-6-map.jpg" width="281" height="624" style="width:135px" alt="नक्शे पर सटीक लोकेशन चिह्नित करें" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>नक्शे पर सटीक लोकेशन चिह्नित करें</h4><p>सोसाइटी परिसर में GPS चालू रखकर खड़े हों। ऐप आपकी वर्तमान लोकेशन दिखाता है; नक्शे पर टैप करके पिन को सही जगह पर ले जाएँ। नक्शे के नीचे अक्षांश (Latitude) और देशांतर (Longitude) दिखते हैं।</p></div></li>
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-7-photo.jpg" width="267" height="597" style="width:134px" alt="साइट की फोटो लें और सबमिट करें" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>साइट की फोटो लें और सबमिट करें</h4><p>“Tap to Capture Photograph” दबाकर सोसाइटी की फोटो लें; नाम का बोर्ड साफ़ दिखना चाहिए। विवरण सही होने का प्रमाणन वाला बॉक्स टिक करें और Submit दबाएँ।</p></div></li>
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-8-success.jpg" width="281" height="624" style="width:135px" alt="पुष्टि देखें और स्थिति ट्रैक करें" loading="lazy" decoding="async"><img src="../assets/geotag/geotag-9-submitted.jpg" width="281" height="624" style="width:135px" alt="पुष्टि देखें और स्थिति ट्रैक करें (2)" loading="lazy" decoding="async"><img src="../assets/geotag/geotag-10-details.jpg" width="281" height="624" style="width:135px" alt="पुष्टि देखें और स्थिति ट्रैक करें (3)" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>पुष्टि देखें और स्थिति ट्रैक करें</h4><p>“Success!” स्क्रीन पर तारीख और समय दिखता है। “Submitted Data” में देखें कि अनुरोध Pending, Approved या Rejected है; View Details से विवरण खोलें।</p></div></li>
+        </ol>
+        <p>तैयार रखें: पंजीकृत मोबाइल नंबर, सोसाइटी का पंजीकृत नाम (या NCD ID) और पिन कोड।</p>
+        <h3 class="geo-sub">ज़रूरी बातें (आधिकारिक पोर्टल के अनुसार)</h3>
+        <ul class="geo-list"><li>ऐप इस्तेमाल करने से पहले Location (GPS) चालू करें।</li><li>जियो-टैग सही रहे, इसलिए ऐप का उपयोग केवल सोसाइटी की वास्तविक जगह पर करें।</li><li>सबमिट करते समय स्थिर इंटरनेट कनेक्शन रखें।</li><li>ऐप केवल आधिकारिक NCD पोर्टल (cooperatives.gov.in) से डाउनलोड करें। पोर्टल इसे अधिकृत NCD फ़ील्ड उपयोगकर्ताओं के लिए बताता है।</li><li>जियो-लोकेशन की मंज़ूरी के लिए NCD पोर्टल पर पंजीकृत मोबाइल नंबर से ही लॉगिन करें।</li></ul>
+        <p>मदद चाहिए? तकनीकी सहायता के लिए NCD हेल्पडेस्क या अपने राज्य/केंद्रशासित प्रदेश के नोडल अधिकारी से संपर्क करें, या D-HUB से संपर्क करें।</p>
+        <p class="geo-actions"><a class="btn btn-outline-dark" href="https://wa.me/?text=%E0%A4%B8%E0%A4%B9%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%86%E0%A4%B5%E0%A4%BE%E0%A4%B8%20%E0%A4%B8%E0%A5%8B%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%9F%E0%A4%BF%E0%A4%AF%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20NCD%20%E0%A4%9C%E0%A4%BF%E0%A4%AF%E0%A5%8B-%E0%A4%9F%E0%A5%88%E0%A4%97%E0%A4%BF%E0%A4%82%E0%A4%97%3A%20%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%A8%E0%A4%B6%E0%A5%89%E0%A4%9F%20%E0%A4%95%E0%A5%87%20%E0%A4%B8%E0%A4%BE%E0%A4%A5%20%E0%A4%9A%E0%A4%B0%E0%A4%A3-%E0%A4%A6%E0%A4%B0-%E0%A4%9A%E0%A4%B0%E0%A4%A3%20%E0%A4%97%E0%A4%BE%E0%A4%87%E0%A4%A1%20https%3A//www.dhubgroup.in/help-desk/ncd-geo-tagging.html%23hindi" target="_blank" rel="noopener">यह गाइड WhatsApp पर शेयर करें</a> <button type="button" class="btn btn-outline-dark geo-copy" data-hash="hindi" data-done="लिंक कॉपी हो गया">इस भाषा का लिंक कॉपी करें</button> <span class="geo-copied" role="status" aria-live="polite"></span></p>
         <p><em>सूचना: D-HUB Project Management Consultancy</em></p>
+      </section>
+
+      <section class="geo-panel" role="tabpanel" id="panel-rh" aria-labelledby="tab-rh" lang="hi-Latn" hidden>
+        <h3>Aapki Housing Society ki NCD Geo-Tagging</h3>
+        <p>Sarkar ki National Cooperative Database (NCD) pahal ke tahat sabhi Co-operative Housing Societies se anurodh hai ki woh apni society ki geo-tagging jald se jald poori karein.</p>
+        <p>Managing Committee ke sadasya neeche diye gaye steps follow karein:</p>
+        <ol>
+          <li><strong>NCD GeoTag app download karein.</strong> Android users upar diye gaye link se app download karein. iPhone users upar diya gaya iPhone button istemal karein (official NCD portal par diya gaya link).</li>
+          <li><strong>Login karein.</strong> User Type mein <em>Co-operative Society</em> chunein. NCD portal par registered mobile number daalein. OTP se login karein.</li>
+          <li><strong>Society chunein aur location capture karein.</strong> App mein apni society ka naam search karein. Society ke premises mein khud maujood rehkar mobile ka GPS ON rakhein. App ke nirdeshon ke anusaar latitude, longitude aur time stamp ke saath photo lein. Photo mein society ke naam ka board saaf dikhna chahiye. Agar app mein society ka naam na mile, to poora registered naam, email ID, registered mobile number aur PIN code technical sudhaar ke liye sambandhit authority ko dein.</li>
+          <li><strong>Verify aur submit karein.</strong> Saari details check karke Submit button dabayein. Submit ki gayi jaankari Sarkari authority ke verification aur approval ke liye jayegi.</li>
+        </ol>
+        <p>Sabhi Housing Societies ki Managing Committees se anurodh hai ki is process ko priority par poora karein. Geo-tagging ke dauran kisi technical samasya ya process ke margdarshan ke liye humse sampark karein.</p>
+        <h3 class="geo-sub">App install karein (official nirdesh)</h3>
+        <p><strong>Aapke phone mein ye hona chahiye:</strong></p>
+        <ul class="geo-list"><li>Android smartphone ya iPhone</li><li>Android 6.0 ya usse upar (iPhone: portal ke anusaar sabhi versions chalte hain)</li><li>Chalu internet connection</li><li>GPS / Location service ON</li><li>Kaafi khaali storage</li></ul>
+        <ol class="geo-list"><li>Is page ke upar diya gaya Android ya iPhone download button dabayein. Yahi links official NCD portal par diye gaye hain.</li><li>Android: link app ka page (Google Play) kholta hai; Install dabayein. Agar phone APK file download kare, to use Downloads folder se kholein, phone pooche tabhi “Unknown Sources” ki permission dein aur Install dabayein.</li><li>iPhone: portal par TestFlight link diya hai. Use apne iPhone par kholein aur Apple ke nirdeshon ka paalan karein. Pehle TestFlight install karna pad sakta hai.</li><li>Poochhe jaane par permissions dein: Location (GPS), aur zaroorat ho to Camera aur Storage. App ke chalne ke liye ye zaroori hain.</li><li>Phone par NCD GeoTag ka icon dikhega. App kholne ke liye us par tap karein.</li></ol>
+        <h3 class="geo-sub">Step-by-step: app mein aapko kya dikhega</h3>
+        <div class="note-box geo-note">Ye screens Sahkarita Mantralaya (Ministry of Cooperation) ki NCD GeoTag user manual (Version 1.0, July 2026) se hain aur sample (test) records dikhati hain. Ye manual multi-state sahkari societies aur national federations ke liye hai, isliye aapki housing society ki screens thodi alag ho sakti hain. Aapki screen alag dikhe to app ke nirdesh maanein aur humse sampark karein.</div>
+        <ol class="geo-steps">
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-1-user-type.jpg" width="591" height="624" style="width:284px" alt="App kholein aur user type chunein" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>App kholein aur user type chunein</h4><p>NCD GeoTag kholein aur “Cooperative Society” chunein.</p></div></li>
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-2-sign-in.jpg" width="281" height="624" style="width:135px" alt="Sign in karein" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>Sign in karein</h4><p>NCD portal par registered mobile number aur screen par dikhne wala verification code daalein, Continue dabayein aur OTP se verify karein.</p></div></li>
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-3-find-society.jpg" width="281" height="624" style="width:135px" alt="Apni society khojein" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>Apni society khojein</h4><p>Society ke naam ya NCD ID se khojein. List ko PIN code se chhota kiya ja sakta hai. Apni society chun kar Continue dabayein. Society list mein na ho, to app apne zile ke District Registrar of Cooperative Societies (DRCS) se sampark karne ko kehta hai, taaki uski details NCD portal par upload ho sakein.</p></div></li>
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-4-functional.jpg" width="389" height="624" style="width:187px" alt="Confirm karein ki society chalu hai" loading="lazy" decoding="async"><img src="../assets/geotag/geotag-5-reason.jpg" width="281" height="624" style="width:135px" alt="Confirm karein ki society chalu hai (2)" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>Confirm karein ki society chalu hai</h4><p>“Is the Society Functional?” ka jawab dein. No chunne par karan chunein: Non Functional, Wrong Entry, Duplicate Entry, Not Exist ya Other.</p></div></li>
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-6-map.jpg" width="281" height="624" style="width:135px" alt="Map par sahi location mark karein" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>Map par sahi location mark karein</h4><p>Society ke premises mein GPS ON karke khade hon. App aapki maujooda location dikhata hai; map par tap karke pin ko sahi jagah par le jayein. Map ke neeche Latitude aur Longitude dikhte hain.</p></div></li>
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-7-photo.jpg" width="267" height="597" style="width:134px" alt="Site ki photo lein aur submit karein" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>Site ki photo lein aur submit karein</h4><p>“Tap to Capture Photograph” dabakar society ki photo lein; naam ka board saaf dikhna chahiye. Details sahi hone ka certification wala box tick karein aur Submit dabayein.</p></div></li>
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-8-success.jpg" width="281" height="624" style="width:135px" alt="Confirmation dekhein aur status track karein" loading="lazy" decoding="async"><img src="../assets/geotag/geotag-9-submitted.jpg" width="281" height="624" style="width:135px" alt="Confirmation dekhein aur status track karein (2)" loading="lazy" decoding="async"><img src="../assets/geotag/geotag-10-details.jpg" width="281" height="624" style="width:135px" alt="Confirmation dekhein aur status track karein (3)" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>Confirmation dekhein aur status track karein</h4><p>“Success!” screen par date aur time dikhte hain. “Submitted Data” mein dekhein ki request Pending, Approved ya Rejected hai; View Details se details kholein.</p></div></li>
+        </ol>
+        <p>Taiyaar rakhein: registered mobile number, society ka registered naam (ya NCD ID) aur PIN code.</p>
+        <h3 class="geo-sub">Zaroori baatein (official portal ke anusaar)</h3>
+        <ul class="geo-list"><li>App use karne se pehle Location (GPS) ON karein.</li><li>Geo-tag sahi rahe, isliye app ka upyog sirf society ki asli jagah par karein.</li><li>Submit karte samay stable internet connection rakhein.</li><li>App sirf official NCD portal (cooperatives.gov.in) se download karein. Portal ise authorised NCD field users ke liye bataata hai.</li><li>Geo-location ki manzoori ke liye NCD portal par registered mobile number se hi login karein.</li></ul>
+        <p>Madad chahiye? Technical sahayata ke liye NCD Helpdesk ya apne State/UT ke Nodal Officer se sampark karein, ya D-HUB se sampark karein.</p>
+        <p class="geo-actions"><a class="btn btn-outline-dark" href="https://wa.me/?text=Co-operative%20Housing%20Societies%20ki%20NCD%20geo-tagging%3A%20screenshots%20ke%20saath%20step-by-step%20guide%20https%3A//www.dhubgroup.in/help-desk/ncd-geo-tagging.html%23roman-hindi" target="_blank" rel="noopener">Ye guide WhatsApp par share karein</a> <button type="button" class="btn btn-outline-dark geo-copy" data-hash="roman-hindi" data-done="Link copy ho gaya">Is bhasha ka link copy karein</button> <span class="geo-copied" role="status" aria-live="polite"></span></p>
+        <p><em>Jaankari: D-HUB Project Management Consultancy</em></p>
       </section>
 
       <section class="geo-panel" role="tabpanel" id="panel-ur" aria-labelledby="tab-ur" lang="ur" dir="rtl" hidden>
@@ -174,12 +317,32 @@
         <p>حکومت کے نیشنل کوآپریٹو ڈیٹابیس (NCD) اقدام کے تحت تمام کوآپریٹو ہاؤسنگ سوسائٹیوں سے درخواست ہے کہ وہ اپنی سوسائٹی کی جیو ٹیگنگ جلد از جلد مکمل کریں۔</p>
         <p>مینیجنگ کمیٹی کے ارکان درج ذیل مراحل پر عمل کریں:</p>
         <ol>
-          <li><strong>NCD GeoTag ایپ ڈاؤن لوڈ کریں۔</strong> اینڈرائیڈ صارفین اوپر دیے گئے لنک سے ایپ ڈاؤن لوڈ کریں۔ آئی فون صارفین وزارتِ کوآپریشن کے سرکاری پورٹل پر مجاز iOS ایپ کی جانچ کریں۔</li>
+          <li><strong>NCD GeoTag ایپ ڈاؤن لوڈ کریں۔</strong> اینڈرائیڈ صارفین اوپر دیے گئے لنک سے ایپ ڈاؤن لوڈ کریں۔ آئی فون صارفین اوپر دیا گیا آئی فون بٹن استعمال کریں (سرکاری NCD پورٹل پر دیا گیا لنک)۔</li>
           <li><strong>لاگ اِن کریں۔</strong> یوزر ٹائپ میں <em>Co-operative Society</em> منتخب کریں۔ NCD پورٹل پر رجسٹرڈ موبائل نمبر درج کریں۔ OTP کے ذریعے لاگ اِن کریں۔</li>
           <li><strong>سوسائٹی منتخب کریں اور مقام درج کریں۔</strong> ایپ میں اپنی سوسائٹی کا نام تلاش کریں۔ سوسائٹی کے احاطے میں موجود رہ کر موبائل کا GPS آن کریں۔ ایپ کی ہدایات کے مطابق عرض البلد، طول البلد اور ٹائم اسٹیمپ کے ساتھ تصویر لیں۔ تصویر میں سوسائٹی کے نام کا بورڈ واضح نظر آنا چاہیے۔ اگر ایپ میں سوسائٹی کا نام نہ ملے تو مکمل رجسٹرڈ نام، ای میل آئی ڈی، رجسٹرڈ موبائل نمبر اور پن کوڈ تکنیکی درستی کے لیے متعلقہ حکام کو فراہم کریں۔</li>
           <li><strong>جانچیں اور جمع کرائیں۔</strong> تمام تفصیلات دیکھ کر Submit بٹن دبائیں۔ جمع کی گئی معلومات حکومتی حکام کی تصدیق اور منظوری کے لیے بھیجی جائیں گی۔</li>
         </ol>
         <p>تمام سوسائٹیوں کی مینیجنگ کمیٹیوں سے درخواست ہے کہ اس عمل کو ترجیحی بنیاد پر مکمل کریں۔ جیو ٹیگنگ کے دوران کسی تکنیکی مسئلے یا طریقۂ کار کی رہنمائی کے لیے ہم سے رابطہ کریں۔</p>
+        <h3 class="geo-sub">ایپ انسٹال کریں (سرکاری ہدایات)</h3>
+        <p><strong>آپ کے فون میں یہ ہونا چاہیے:</strong></p>
+        <ul class="geo-list"><li>اینڈرائیڈ اسمارٹ فون یا آئی فون</li><li>اینڈرائیڈ 6.0 یا اس سے اوپر (آئی فون: پورٹل کے مطابق تمام ورژن چلتے ہیں)</li><li>چالو انٹرنیٹ کنکشن</li><li>GPS / لوکیشن سروس آن</li><li>کافی خالی اسٹوریج</li></ul>
+        <ol class="geo-list"><li>اس صفحے کے اوپر دیا گیا اینڈرائیڈ یا آئی فون ڈاؤن لوڈ بٹن دبائیں۔ یہی لنک سرکاری NCD پورٹل پر دیے گئے ہیں۔</li><li>اینڈرائیڈ: لنک ایپ کا صفحہ (Google Play) کھولتا ہے؛ Install دبائیں۔ اگر فون APK فائل ڈاؤن لوڈ کرے تو اسے Downloads فولڈر سے کھولیں، فون پوچھے تبھی “Unknown Sources” کی اجازت دیں اور Install دبائیں۔</li><li>آئی فون: پورٹل پر TestFlight لنک دیا گیا ہے۔ اسے اپنے آئی فون پر کھولیں اور Apple کی ہدایات پر عمل کریں۔ پہلے TestFlight انسٹال کرنا پڑ سکتا ہے۔</li><li>پوچھے جانے پر اجازتیں دیں: Location (GPS)، اور ضرورت ہو تو Camera اور Storage۔ ایپ کے چلنے کے لیے یہ ضروری ہیں۔</li><li>فون پر NCD GeoTag کا آئیکن نظر آئے گا۔ ایپ کھولنے کے لیے اس پر ٹیپ کریں۔</li></ol>
+        <h3 class="geo-sub">مرحلہ وار: ایپ میں آپ کو کیا نظر آئے گا</h3>
+        <div class="note-box geo-note">یہ اسکرینیں وزارتِ کوآپریشن کے NCD GeoTag یوزر مینول (ورژن 1.0، جولائی 2026) سے ہیں اور نمونہ (ٹیسٹ) ریکارڈ دکھاتی ہیں۔ یہ مینول ملٹی اسٹیٹ کوآپریٹو سوسائٹیوں اور نیشنل فیڈریشنز کے لیے ہے، اس لیے آپ کی ہاؤسنگ سوسائٹی کی اسکرینیں کچھ مختلف ہو سکتی ہیں۔ آپ کی اسکرین مختلف ہو تو ایپ کی ہدایات پر عمل کریں اور ہم سے رابطہ کریں۔</div>
+        <ol class="geo-steps">
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-1-user-type.jpg" width="591" height="624" style="width:284px" alt="ایپ کھولیں اور یوزر ٹائپ منتخب کریں" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>ایپ کھولیں اور یوزر ٹائپ منتخب کریں</h4><p>NCD GeoTag کھولیں اور “Cooperative Society” منتخب کریں۔</p></div></li>
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-2-sign-in.jpg" width="281" height="624" style="width:135px" alt="سائن اِن کریں" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>سائن اِن کریں</h4><p>NCD پورٹل پر رجسٹرڈ موبائل نمبر اور اسکرین پر نظر آنے والا ویریفکیشن کوڈ درج کریں، Continue دبائیں اور OTP سے تصدیق کریں۔</p></div></li>
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-3-find-society.jpg" width="281" height="624" style="width:135px" alt="اپنی سوسائٹی تلاش کریں" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>اپنی سوسائٹی تلاش کریں</h4><p>سوسائٹی کے نام یا NCD ID سے تلاش کریں۔ فہرست کو پن کوڈ سے محدود کیا جا سکتا ہے۔ اپنی سوسائٹی منتخب کر کے Continue دبائیں۔ سوسائٹی فہرست میں نہ ہو تو ایپ اپنے ضلع کے ڈسٹرکٹ رجسٹرار آف کوآپریٹو سوسائٹیز (DRCS) سے رابطہ کرنے کو کہتی ہے تاکہ اس کی تفصیلات NCD پورٹل پر اپ لوڈ ہو سکیں۔</p></div></li>
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-4-functional.jpg" width="389" height="624" style="width:187px" alt="تصدیق کریں کہ سوسائٹی فعال ہے" loading="lazy" decoding="async"><img src="../assets/geotag/geotag-5-reason.jpg" width="281" height="624" style="width:135px" alt="تصدیق کریں کہ سوسائٹی فعال ہے (2)" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>تصدیق کریں کہ سوسائٹی فعال ہے</h4><p>“Is the Society Functional?” کا جواب دیں۔ No منتخب کرنے پر وجہ منتخب کریں: Non Functional، Wrong Entry، Duplicate Entry، Not Exist یا Other۔</p></div></li>
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-6-map.jpg" width="281" height="624" style="width:135px" alt="نقشے پر درست مقام نشان زد کریں" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>نقشے پر درست مقام نشان زد کریں</h4><p>سوسائٹی کے احاطے میں GPS آن رکھ کر کھڑے ہوں۔ ایپ آپ کا موجودہ مقام دکھاتی ہے؛ نقشے پر ٹیپ کر کے پن کو درست جگہ پر لے جائیں۔ نقشے کے نیچے عرض البلد (Latitude) اور طول البلد (Longitude) نظر آتے ہیں۔</p></div></li>
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-7-photo.jpg" width="267" height="597" style="width:134px" alt="سائٹ کی تصویر لیں اور جمع کرائیں" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>سائٹ کی تصویر لیں اور جمع کرائیں</h4><p>“Tap to Capture Photograph” دبا کر سوسائٹی کی تصویر لیں؛ نام کا بورڈ واضح نظر آنا چاہیے۔ تفصیلات درست ہونے کی تصدیق والا خانہ ٹک کریں اور Submit دبائیں۔</p></div></li>
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-8-success.jpg" width="281" height="624" style="width:135px" alt="تصدیقی اسکرین دیکھیں اور اسٹیٹس ٹریک کریں" loading="lazy" decoding="async"><img src="../assets/geotag/geotag-9-submitted.jpg" width="281" height="624" style="width:135px" alt="تصدیقی اسکرین دیکھیں اور اسٹیٹس ٹریک کریں (2)" loading="lazy" decoding="async"><img src="../assets/geotag/geotag-10-details.jpg" width="281" height="624" style="width:135px" alt="تصدیقی اسکرین دیکھیں اور اسٹیٹس ٹریک کریں (3)" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>تصدیقی اسکرین دیکھیں اور اسٹیٹس ٹریک کریں</h4><p>“Success!” اسکرین پر تاریخ اور وقت نظر آتے ہیں۔ “Submitted Data” میں دیکھیں کہ درخواست Pending، Approved یا Rejected ہے؛ View Details سے تفصیلات کھولیں۔</p></div></li>
+        </ol>
+        <p>تیار رکھیں: رجسٹرڈ موبائل نمبر، سوسائٹی کا رجسٹرڈ نام (یا NCD ID) اور پن کوڈ۔</p>
+        <h3 class="geo-sub">اہم باتیں (سرکاری پورٹل کے مطابق)</h3>
+        <ul class="geo-list"><li>ایپ استعمال کرنے سے پہلے Location (GPS) آن کریں۔</li><li>جیو ٹیگ درست رہے، اس لیے ایپ صرف سوسائٹی کی اصل جگہ پر استعمال کریں۔</li><li>جمع کراتے وقت مستحکم انٹرنیٹ کنکشن رکھیں۔</li><li>ایپ صرف سرکاری NCD پورٹل (cooperatives.gov.in) سے ڈاؤن لوڈ کریں۔ پورٹل اسے مجاز NCD فیلڈ صارفین کے لیے بتاتا ہے۔</li><li>جیو لوکیشن کی منظوری کے لیے NCD پورٹل پر رجسٹرڈ موبائل نمبر سے ہی لاگ اِن کریں۔</li></ul>
+        <p>مدد چاہیے؟ تکنیکی معاونت کے لیے NCD ہیلپ ڈیسک یا اپنی ریاست/مرکزی علاقے کے نوڈل افسر سے رابطہ کریں، یا D-HUB سے رابطہ کریں۔</p>
+        <p class="geo-actions"><a class="btn btn-outline-dark" href="https://wa.me/?text=%DA%A9%D9%88%D8%A2%D9%BE%D8%B1%DB%8C%D9%B9%D9%88%20%DB%81%D8%A7%D8%A4%D8%B3%D9%86%DA%AF%20%D8%B3%D9%88%D8%B3%D8%A7%D8%A6%D9%B9%DB%8C%D9%88%DA%BA%20%DA%A9%DB%8C%20NCD%20%D8%AC%DB%8C%D9%88%20%D9%B9%DB%8C%DA%AF%D9%86%DA%AF%3A%20%D8%A7%D8%B3%DA%A9%D8%B1%DB%8C%D9%86%20%D8%B4%D8%A7%D9%B9%D8%B3%20%DA%A9%DB%92%20%D8%B3%D8%A7%D8%AA%DA%BE%20%D9%85%D8%B1%D8%AD%D9%84%DB%81%20%D9%88%D8%A7%D8%B1%20%DA%AF%D8%A7%D8%A6%DB%8C%DA%88%20https%3A//www.dhubgroup.in/help-desk/ncd-geo-tagging.html%23urdu" target="_blank" rel="noopener">یہ گائیڈ WhatsApp پر شیئر کریں</a> <button type="button" class="btn btn-outline-dark geo-copy" data-hash="urdu" data-done="لنک کاپی ہو گیا">اس زبان کا لنک کاپی کریں</button> <span class="geo-copied" role="status" aria-live="polite"></span></p>
         <p><em>معلومات فراہم کنندہ: D-HUB Project Management Consultancy</em></p>
       </section>
 
@@ -188,12 +351,32 @@
         <p>Hukoomat ke National Cooperative Database (NCD) iqdam ke tehat tamam Co-operative Housing Societies se guzarish hai ke apni society ki geo-tagging jald az jald mukammal karein.</p>
         <p>Managing Committee ke members darj zel marahil par amal karein:</p>
         <ol>
-          <li><strong>NCD GeoTag app download karein.</strong> Android users upar di gayi link se app download karein. iPhone users Ministry of Cooperation ke sarkari portal par authorised iOS app check karein.</li>
+          <li><strong>NCD GeoTag app download karein.</strong> Android users upar di gayi link se app download karein. iPhone users upar diya gaya iPhone button istemal karein (sarkari NCD portal par diya gaya link).</li>
           <li><strong>Login karein.</strong> User Type mein <em>Co-operative Society</em> select karein. NCD portal par registered mobile number darj karein. OTP ke zariye login karein.</li>
           <li><strong>Society select karein aur location capture karein.</strong> App mein apni society ka naam search karein. Society ke premises mein maujood reh kar mobile ka GPS ON karein. App ki hidayat ke mutabiq latitude, longitude aur time stamp ke saath tasveer lein. Tasveer mein society ke naam ka board wazeh nazar aana chahiye. Agar app mein society ka naam na mile to mukammal registered naam, email ID, registered mobile number aur PIN code technical correction ke liye mutaalliq authority ko dein.</li>
           <li><strong>Verify aur submit karein.</strong> Tamam tafseelat check karne ke baad Submit button dabayein. Jama shuda maloomat hukoomati authority ki verification aur approval ke liye bheji jayengi.</li>
         </ol>
         <p>Tamam Housing Societies ki Managing Committees se guzarish hai ke is process ko tarjeeh par mukammal karein. Geo-tagging ke dauran kisi technical masle ya procedural rehnumai ke liye humse rabta karein.</p>
+        <h3 class="geo-sub">App install karein (sarkari hidayat)</h3>
+        <p><strong>Aapke phone mein ye hona chahiye:</strong></p>
+        <ul class="geo-list"><li>Android smartphone ya iPhone</li><li>Android 6.0 ya us se upar (iPhone: portal ke mutabiq tamam versions chalte hain)</li><li>Chalu internet connection</li><li>GPS / Location service ON</li><li>Kaafi khali storage</li></ul>
+        <ol class="geo-list"><li>Is page ke upar diya gaya Android ya iPhone download button dabayein. Yehi links sarkari NCD portal par diye gaye hain.</li><li>Android: link app ka page (Google Play) kholta hai; Install dabayein. Agar phone APK file download kare to use Downloads folder se kholein, phone poochhe tabhi “Unknown Sources” ki ijazat dein aur Install dabayein.</li><li>iPhone: portal par TestFlight link diya gaya hai. Use apne iPhone par kholein aur Apple ki hidayat par amal karein. Pehle TestFlight install karna pad sakta hai.</li><li>Poochhe jaane par ijazatein dein: Location (GPS), aur zaroorat ho to Camera aur Storage. App ke chalne ke liye ye zaroori hain.</li><li>Phone par NCD GeoTag ka icon nazar aayega. App kholne ke liye us par tap karein.</li></ol>
+        <h3 class="geo-sub">Marhala-war: app mein aapko kya nazar aayega</h3>
+        <div class="note-box geo-note">Ye screens Wizarat-e-Cooperation ke NCD GeoTag user manual (Version 1.0, July 2026) se hain aur sample (test) records dikhati hain. Ye manual multi-state cooperative societies aur national federations ke liye hai, is liye aapki housing society ki screens kuch mukhtalif ho sakti hain. Aapki screen mukhtalif ho to app ki hidayat par amal karein aur humse rabta karein.</div>
+        <ol class="geo-steps">
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-1-user-type.jpg" width="591" height="624" style="width:284px" alt="App kholein aur user type muntakhib karein" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>App kholein aur user type muntakhib karein</h4><p>NCD GeoTag kholein aur “Cooperative Society” muntakhib karein.</p></div></li>
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-2-sign-in.jpg" width="281" height="624" style="width:135px" alt="Sign in karein" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>Sign in karein</h4><p>NCD portal par registered mobile number aur screen par nazar aane wala verification code darj karein, Continue dabayein aur OTP se tasdeeq karein.</p></div></li>
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-3-find-society.jpg" width="281" height="624" style="width:135px" alt="Apni society talash karein" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>Apni society talash karein</h4><p>Society ke naam ya NCD ID se talash karein. Fehrist ko PIN code se mehdood kiya ja sakta hai. Apni society muntakhib kar ke Continue dabayein. Society fehrist mein na ho to app apne zile ke District Registrar of Cooperative Societies (DRCS) se rabta karne ko kehti hai, taa-ke us ki tafseelat NCD portal par upload ho sakein.</p></div></li>
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-4-functional.jpg" width="389" height="624" style="width:187px" alt="Tasdeeq karein ke society faal hai" loading="lazy" decoding="async"><img src="../assets/geotag/geotag-5-reason.jpg" width="281" height="624" style="width:135px" alt="Tasdeeq karein ke society faal hai (2)" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>Tasdeeq karein ke society faal hai</h4><p>“Is the Society Functional?” ka jawab dein. No muntakhib karne par wajah chunein: Non Functional, Wrong Entry, Duplicate Entry, Not Exist ya Other.</p></div></li>
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-6-map.jpg" width="281" height="624" style="width:135px" alt="Naqshe par durust maqam nishan zad karein" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>Naqshe par durust maqam nishan zad karein</h4><p>Society ke premises mein GPS ON rakh kar khade hon. App aapka maujooda maqam dikhati hai; naqshe par tap kar ke pin ko durust jagah par le jayein. Naqshe ke neeche Latitude aur Longitude nazar aate hain.</p></div></li>
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-7-photo.jpg" width="267" height="597" style="width:134px" alt="Site ki tasveer lein aur submit karein" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>Site ki tasveer lein aur submit karein</h4><p>“Tap to Capture Photograph” dabakar society ki tasveer lein; naam ka board wazeh nazar aana chahiye. Tafseelat durust hone ki tasdeeq wala box tick karein aur Submit dabayein.</p></div></li>
+        <li><div class="geo-shots"><img src="../assets/geotag/geotag-8-success.jpg" width="281" height="624" style="width:135px" alt="Tasdeeqi screen dekhein aur status track karein" loading="lazy" decoding="async"><img src="../assets/geotag/geotag-9-submitted.jpg" width="281" height="624" style="width:135px" alt="Tasdeeqi screen dekhein aur status track karein (2)" loading="lazy" decoding="async"><img src="../assets/geotag/geotag-10-details.jpg" width="281" height="624" style="width:135px" alt="Tasdeeqi screen dekhein aur status track karein (3)" loading="lazy" decoding="async"></div><div class="geo-step-text"><h4>Tasdeeqi screen dekhein aur status track karein</h4><p>“Success!” screen par tareekh aur waqt nazar aate hain. “Submitted Data” mein dekhein ke darkhwast Pending, Approved ya Rejected hai; View Details se tafseelat kholein.</p></div></li>
+        </ol>
+        <p>Tayyar rakhein: registered mobile number, society ka registered naam (ya NCD ID) aur PIN code.</p>
+        <h3 class="geo-sub">Ahem baatein (sarkari portal ke mutabiq)</h3>
+        <ul class="geo-list"><li>App istemal karne se pehle Location (GPS) ON karein.</li><li>Geo-tag durust rahe, is liye app sirf society ki asal jagah par istemal karein.</li><li>Jama karate waqt mustahkam internet connection rakhein.</li><li>App sirf sarkari NCD portal (cooperatives.gov.in) se download karein. Portal ise mujaaz NCD field users ke liye batata hai.</li><li>Geo-location ki manzoori ke liye NCD portal par registered mobile number se hi login karein.</li></ul>
+        <p>Madad chahiye? Technical madad ke liye NCD Helpdesk ya apne State/UT ke Nodal Officer se rabta karein, ya D-HUB se rabta karein.</p>
+        <p class="geo-actions"><a class="btn btn-outline-dark" href="https://wa.me/?text=Co-operative%20Housing%20Societies%20ki%20NCD%20geo-tagging%3A%20screenshots%20ke%20saath%20marhala-war%20guide%20https%3A//www.dhubgroup.in/help-desk/ncd-geo-tagging.html%23roman-urdu" target="_blank" rel="noopener">Ye guide WhatsApp par share karein</a> <button type="button" class="btn btn-outline-dark geo-copy" data-hash="roman-urdu" data-done="Link copy ho gaya">Is zaban ka link copy karein</button> <span class="geo-copied" role="status" aria-live="polite"></span></p>
         <p><em>Maloomat faraham karne wala: D-HUB Project Management Consultancy</em></p>
       </section>
     </div>
@@ -207,6 +390,13 @@
         <a class="btn btn-light" href="tel:+918850665079">Call +91 88506 65079</a>
       </p>
     </div>
+
+    <div class="geo-card share-card">
+      <img class="store-qr" src="../assets/geotag/qr-page.svg" width="160" height="160" alt="QR code: open this NCD geo-tagging guide" loading="lazy">
+      <p><strong>Share this guide.</strong> Scan the QR code to open it on another phone. To promote one language, use the WhatsApp or Copy link button under that language tab: each tab has its own link, such as <code>#urdu</code> or <code>#hindi</code>.</p>
+    </div>
+
+    <p class="geo-views" id="geo-views">1,000 page views</p>
 
   </div>
 </section>
@@ -271,7 +461,10 @@
 <script>
 (function () {
   var tabs = Array.prototype.slice.call(document.querySelectorAll('.geo-tab'));
-  function show(tab) {
+  var HASH = { en: 'english', mr: 'marathi', hi: 'hindi', rh: 'roman-hindi', ur: 'urdu', roman: 'roman-urdu' };
+  var PAGE = 'https://www.dhubgroup.in/help-desk/ncd-geo-tagging.html';
+  function keyOf(tab) { return tab.id.replace('tab-', ''); }
+  function select(tab, focus) {
     tabs.forEach(function (t) {
       var on = t === tab;
       t.setAttribute('aria-selected', on ? 'true' : 'false');
@@ -279,10 +472,20 @@
       t.classList.toggle('is-active', on);
       document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
     });
-    tab.focus();
+    if (focus) { tab.focus(); }
+  }
+  function fromHash() {
+    var h = '';
+    try { h = decodeURIComponent((location.hash || '').slice(1)).toLowerCase(); } catch (e) { h = ''; }
+    for (var i = 0; i < tabs.length; i++) { if (HASH[keyOf(tabs[i])] === h) { return tabs[i]; } }
+    return null;
+  }
+  function go(tab) {
+    select(tab, true);
+    if (window.history && history.replaceState) { history.replaceState(null, '', '#' + HASH[keyOf(tab)]); }
   }
   tabs.forEach(function (t, i) {
-    t.addEventListener('click', function () { show(t); });
+    t.addEventListener('click', function () { go(t); });
     t.addEventListener('keydown', function (e) {
       var n;
       if (e.key === 'ArrowRight') n = (i + 1) % tabs.length;
@@ -291,9 +494,51 @@
       else if (e.key === 'End') n = tabs.length - 1;
       else return;
       e.preventDefault();
-      show(tabs[n]);
+      go(tabs[n]);
     });
   });
+  window.addEventListener('hashchange', function () { var t = fromHash(); if (t) { select(t, false); } });
+  var first = fromHash();
+  if (first) {
+    select(first, false);
+    setTimeout(function () { var el = document.getElementById('procedure-title'); if (el) { el.scrollIntoView(); } }, 0);
+  }
+  function copyText(text, ok) {
+    function fallback() {
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      var done = false;
+      try { done = document.execCommand('copy'); } catch (e) { done = false; }
+      document.body.removeChild(ta);
+      if (done) { ok(); } else { window.prompt('Copy this link:', text); }
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(ok, fallback);
+    } else { fallback(); }
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('.geo-copy'), function (b) {
+    b.addEventListener('click', function () {
+      var note = b.parentNode.querySelector('.geo-copied');
+      copyText(PAGE + '#' + b.getAttribute('data-hash'), function () {
+        note.textContent = b.getAttribute('data-done');
+        setTimeout(function () { note.textContent = ''; }, 3000);
+      });
+    });
+  });
+})();
+</script>
+<script>
+(function () {
+  var counter = document.getElementById("geo-views");
+  fetch("/php/faq-views.php?page=ncd-geotag", { cache: "no-store" })
+    .then(function (r) { if (!r.ok) { throw new Error("unavailable"); } return r.json(); })
+    .then(function (d) {
+      if (d && Number.isSafeInteger(d.views) && d.views >= 1000) {
+        counter.textContent = d.views.toLocaleString("en-IN") + " page views";
+      }
+    })
+    .catch(function () { /* keep the starting value */ });
 })();
 </script>
 </body>
