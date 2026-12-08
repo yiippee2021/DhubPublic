@@ -27,3 +27,8 @@ RewriteRule ^index\.html$ / [R=301,L]
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
   Header always set X-Frame-Options "SAMEORIGIN"
 </IfModule>
+
+# Documentation files are for developers, not visitors.
+<FilesMatch "^README\.md$">
+  Require all denied
+</FilesMatch>
