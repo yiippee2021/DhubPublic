@@ -14,7 +14,11 @@
   var MAX_MONTHS = 360;
   // Excel preserves 15 significant digits, including the two decimal places for paise.
   var MAX_BALANCE_PAISE = 999999999999999;
-  var INTEREST_METHOD = "Monthly interest = (opening balance + monthly maintenance) x annual rate / 12. Interest is rounded to the nearest paisa and carried into the next month.";
+  var INTEREST_METHOD = "Simple interest. Each month: unpaid maintenance (opening balance plus that month's maintenance) x annual rate / 12, rounded to the nearest paisa. Interest is added up separately and is never charged on interest.";
+  // Rule 106C-12 of the Maharashtra Co-operative Societies Rules, 1961 (Amendment Rules, 2026): at most simple interest of 12% a year.
+  var RATE_LIMIT = 12;
+  var RATE_NOTICE = "Rule 106C-12 of the Maharashtra Co-operative Societies Rules, 1961 (inserted by the Amendment Rules, 2026) allows interest on defaulted charges only at the rate fixed by the general body, not exceeding simple interest of 12% a year. A higher rate may have applied to earlier periods under the bye-laws then in force. Check the rate and the period before relying on this statement.";
+  var RATE_NOTE_SHORT = "Above 12% a year. Rule 106C-12 allows at most simple interest of 12% a year on defaulted charges. For earlier periods, check the bye-laws then in force.";
   var MONTH_NAMES = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
   var LIBRARIES = {
     xlsx: "../assets/vendor/xlsx.full.min.js",
@@ -263,6 +267,7 @@
     var card = el("div", { className: "range-card" }, [
       el("h3", { className: "range-title", text: "Range" }),
       row,
+      el("p", { className: "calc-hint range-rate-note", role: "status", hidden: "hidden", text: RATE_NOTE_SHORT }),
       el("button", { type: "button", className: "btn-link range-remove", text: "Remove this range" })
     ]);
     $("range-list").appendChild(card);
@@ -276,6 +281,15 @@
     var card = addRange(lastTo === null ? "" : monthValue(lastTo + 1));
     renumberRanges();
     card.querySelector(".range-to").focus();
+  }
+
+  function onRangeListInput(event) {
+    if (!event.target.classList.contains("range-rate")) {
+      return;
+    }
+    var card = event.target.closest(".range-card");
+    var rate = parseRate(event.target.value);
+    card.querySelector(".range-rate-note").hidden = !(rate !== null && rate > RATE_LIMIT);
   }
 
   function onRangeListClick(event) {
@@ -347,22 +361,25 @@
     return { errors: errors, member: member, room: room, pending: pending, monthly: monthly, ranges: ranges };
   }
 
-  // Month by month: opening + monthly maintenance = amount carried in; interest = carried in x rate / 12.
+  // Simple interest. Each month the unpaid maintenance (opening balance plus that month's maintenance) is the
+  // principal, and interest = principal x rate / 12. Interest is added up separately and is never charged on interest.
   function buildStatement(input) {
     var rows = [];
-    var opening = input.pending;
+    var principal = input.pending;
+    var interestSoFar = 0;
     for (var r = 0; r < input.ranges.length; r++) {
       var range = input.ranges[r];
-      // Rate in hundredths of a per cent. Interest in paise = base x rate / 1200 = base x rate100 / 120000, rounded half up.
+      // Rate in hundredths of a per cent. Interest in paise = principal x rate100 / 120000, rounded half up.
       var rate100 = Math.round(range.rate * 100);
       for (var m = range.from; m <= range.to; m++) {
-        var base = opening + input.monthly;
+        principal += input.monthly;
         // Split the division so the intermediate product stays within the safe integer range.
-        var whole = Math.floor(base / 120000);
-        var remainder = base % 120000;
+        var whole = Math.floor(principal / 120000);
+        var remainder = principal % 120000;
         var interest = whole * rate100 + Math.floor((remainder * rate100 + 60000) / 120000);
-        var closing = base + interest;
-        if (closing > MAX_BALANCE_PAISE) {
+        interestSoFar += interest;
+        var total = principal + interestSoFar;
+        if (total > MAX_BALANCE_PAISE) {
           return null;
         }
         rows.push({
@@ -370,20 +387,15 @@
           month: monthLabel(m),
           range: r + 1,
           rate: range.rate,
-          opening: opening,
           maintenance: input.monthly,
+          principal: principal,
           interest: interest,
-          closing: closing
+          interestSoFar: interestSoFar,
+          total: total
         });
-        opening = closing;
       }
     }
-    var totals = rows.reduce(function (sum, row) {
-      sum.maintenance += row.maintenance;
-      sum.interest += row.interest;
-      return sum;
-    }, { maintenance: 0, interest: 0 });
-    var final = rows.length ? rows[rows.length - 1].closing : input.pending;
+    var final = rows.length ? rows[rows.length - 1].total : input.pending;
     return {
       member: input.member,
       room: input.room,
@@ -391,8 +403,11 @@
       monthly: input.monthly,
       ranges: input.ranges,
       rows: rows,
-      totals: totals,
+      totals: { maintenance: rows.length * input.monthly, interest: interestSoFar },
+      principal: principal,
+      interestTotal: interestSoFar,
       final: final,
+      highRate: input.ranges.some(function (range) { return range.rate > RATE_LIMIT; }),
       generated: new Intl.DateTimeFormat("en-IN", {
         timeZone: "Asia/Kolkata", dateStyle: "medium", timeStyle: "short"
       }).format(new Date()) + " IST"
@@ -407,9 +422,11 @@
     [
       ["Member", stmt.member],
       ["Room or flat number", stmt.room],
-      ["Initial opening balance (pending maintenance)", "₹ " + formatAmount(stmt.pending)],
+      ["Unpaid maintenance at the start (opening balance)", "₹ " + formatAmount(stmt.pending)],
       ["Monthly maintenance", "₹ " + formatAmount(stmt.monthly)],
-      ["Final amount at the end of the period", "₹ " + formatAmount(stmt.final)],
+      ["Total unpaid maintenance at the end", "₹ " + formatAmount(stmt.principal)],
+      ["Total simple interest", "₹ " + formatAmount(stmt.interestTotal)],
+      ["Total due at the end of the period", "₹ " + formatAmount(stmt.final)],
       ["Generated", stmt.generated]
     ].forEach(function (item) {
       summary.appendChild(el("div", { className: "summary-item" }, [
@@ -417,6 +434,10 @@
         el("dd", { text: item[1] })
       ]));
     });
+
+    var notice = $("rate-notice");
+    notice.textContent = stmt.highRate ? RATE_NOTICE : "";
+    notice.hidden = !stmt.highRate;
 
     var rangesBody = $("ranges-table").querySelector("tbody");
     rangesBody.textContent = "";
@@ -436,25 +457,27 @@
       body.appendChild(el("tr", {}, [
         el("td", { text: String(row.no) }),
         el("td", { text: row.month }),
-        el("td", { text: String(row.range) }),
         el("td", { className: "num", text: String(row.rate) }),
-        el("td", { className: "num", text: formatAmount(row.opening) }),
         el("td", { className: "num", text: formatAmount(row.maintenance) }),
+        el("td", { className: "num", text: formatAmount(row.principal) }),
         el("td", { className: "num", text: formatAmount(row.interest) }),
-        el("td", { className: "num", text: formatAmount(row.closing) })
+        el("td", { className: "num", text: formatAmount(row.interestSoFar) }),
+        el("td", { className: "num", text: formatAmount(row.total) })
       ]));
     });
 
     var foot = $("statement").querySelector("tfoot");
     foot.textContent = "";
     foot.appendChild(el("tr", {}, [
-      el("td", { colspan: "5", text: "Totals for the period" }),
+      el("td", { colspan: "3", text: "Totals for the period" }),
       el("td", { className: "num", text: formatAmount(stmt.totals.maintenance) }),
+      el("td", { className: "num", text: "" }),
       el("td", { className: "num", text: formatAmount(stmt.totals.interest) }),
+      el("td", { className: "num", text: "" }),
       el("td", { className: "num", text: "" })
     ]));
     foot.appendChild(el("tr", {}, [
-      el("td", { colspan: "7", text: "Final amount at the end of the selected period" }),
+      el("td", { colspan: "7", text: "Total due at the end of the selected period (unpaid maintenance + simple interest)" }),
       el("td", { className: "num", text: formatAmount(stmt.final) })
     ]));
   }
@@ -541,6 +564,8 @@
 
   function clearStatement() {
     $("statement-summary").textContent = "";
+    $("rate-notice").textContent = "";
+    $("rate-notice").hidden = true;
     $("ranges-table").querySelector("tbody").textContent = "";
     $("statement").querySelector("tbody").textContent = "";
     $("statement").querySelector("tfoot").textContent = "";
@@ -600,26 +625,32 @@
     push(["Member name", stmt.member]);
     push(["Room or flat number", stmt.room]);
     push(["Generated", stmt.generated]);
-    money.push([push(["Initial opening balance (pending maintenance), Rs", rupees(stmt.pending)]), 1]);
+    money.push([push(["Unpaid maintenance at the start (opening balance), Rs", rupees(stmt.pending)]), 1]);
     money.push([push(["Monthly maintenance, Rs", rupees(stmt.monthly)]), 1]);
+    money.push([push(["Total unpaid maintenance at the end, Rs", rupees(stmt.principal)]), 1]);
+    money.push([push(["Total simple interest, Rs", rupees(stmt.interestTotal)]), 1]);
+    money.push([push(["Total due at the end of the period, Rs", rupees(stmt.final)]), 1]);
     push([]);
     push(["Interest method", INTEREST_METHOD]);
+    if (stmt.highRate) {
+      push(["Notice", RATE_NOTICE]);
+    }
     push([]);
     push(["Range", "From", "To", "Months", "Rate (% a year)"]);
     stmt.ranges.forEach(function (range, i) {
       push(["Range " + (i + 1), monthLabel(range.from), monthLabel(range.to), range.to - range.from + 1, range.rate]);
     });
     push([]);
-    push(["No.", "Month", "Range", "Rate (% a year)", "Opening balance (Rs)", "Monthly maintenance (Rs)", "Interest (Rs)", "Closing total (Rs)"]);
+    push(["No.", "Month", "Rate (% a year)", "Monthly maintenance (Rs)", "Unpaid maintenance (Rs)", "Interest this month (Rs)", "Interest so far (Rs)", "Total due (Rs)"]);
     stmt.rows.forEach(function (row) {
-      var r = push([row.no, row.month, row.range, row.rate, rupees(row.opening), rupees(row.maintenance), rupees(row.interest), rupees(row.closing)]);
-      [4, 5, 6, 7].forEach(function (c) {
+      var r = push([row.no, row.month, row.rate, rupees(row.maintenance), rupees(row.principal), rupees(row.interest), rupees(row.interestSoFar), rupees(row.total)]);
+      [3, 4, 5, 6, 7].forEach(function (c) {
         money.push([r, c]);
       });
     });
-    var totals = push(["", "Totals for the period", "", "", "", rupees(stmt.totals.maintenance), rupees(stmt.totals.interest), ""]);
-    money.push([totals, 5], [totals, 6]);
-    var final = push(["", "Final amount at the end of the selected period (Rs)", "", "", "", "", "", rupees(stmt.final)]);
+    var totals = push(["", "Totals for the period", "", rupees(stmt.totals.maintenance), "", rupees(stmt.totals.interest), "", ""]);
+    money.push([totals, 3], [totals, 5]);
+    var final = push(["", "Total due at the end of the selected period (unpaid maintenance + simple interest), Rs", "", "", "", "", "", rupees(stmt.final)]);
     money.push([final, 7]);
     push([]);
     push(["Prepared with the D-HUB Maintenance Arrears Calculator. Figures are an estimate, not legal advice."]);
@@ -642,7 +673,7 @@
           ws[ref].z = "#,##0.00";
         }
       });
-      ws["!cols"] = [{ wch: 12 }, { wch: 30 }, { wch: 14 }, { wch: 14 }, { wch: 22 }, { wch: 26 }, { wch: 18 }, { wch: 20 }];
+      ws["!cols"] = [{ wch: 14 }, { wch: 34 }, { wch: 16 }, { wch: 24 }, { wch: 24 }, { wch: 24 }, { wch: 20 }, { wch: 18 }];
       var wb = XLSX.utils.book_new();
       XLSX.utils.book_append_sheet(wb, ws, "Statement");
       XLSX.writeFile(wb, fileName(stmt, "xlsx"));
@@ -680,15 +711,23 @@
       doc.text("Member: " + stmt.member, 14, 37);
       doc.text("Room or flat number: " + stmt.room, 110, 37);
       doc.text("Generated: " + stmt.generated, 14, 43);
-      doc.text("Initial opening balance (pending maintenance): Rs " + formatAmount(stmt.pending), 14, 49);
+      doc.text("Unpaid maintenance at the start (opening balance): Rs " + formatAmount(stmt.pending), 14, 49);
       doc.text("Monthly maintenance: Rs " + formatAmount(stmt.monthly), 14, 55);
 
       doc.setFontSize(9);
       var methodLines = doc.splitTextToSize(INTEREST_METHOD, 182);
       doc.text(methodLines, 14, 61);
+      var nextY = 61 + methodLines.length * 4 + 2;
+      if (stmt.highRate) {
+        var noticeLines = doc.splitTextToSize("Notice: " + RATE_NOTICE, 182);
+        doc.setTextColor(122, 31, 22);
+        doc.text(noticeLines, 14, nextY);
+        doc.setTextColor(0, 0, 0);
+        nextY += noticeLines.length * 4 + 2;
+      }
 
       doc.autoTable({
-        startY: 65 + methodLines.length * 4,
+        startY: nextY + 2,
         head: [["Range", "From", "To", "Months", "Rate (% a year)"]],
         body: stmt.ranges.map(function (range, i) {
           return ["Range " + (i + 1), monthLabel(range.from), monthLabel(range.to), String(range.to - range.from + 1), String(range.rate)];
@@ -699,19 +738,19 @@
 
       doc.autoTable({
         startY: doc.lastAutoTable.finalY + 6,
-        head: [["No.", "Month", "Range", "Rate %", "Opening (Rs)", "Maintenance (Rs)", "Interest (Rs)", "Closing (Rs)"]],
+        head: [["No.", "Month", "Rate %", "Maintenance (Rs)", "Unpaid (Rs)", "Interest (Rs)", "Interest so far (Rs)", "Total due (Rs)"]],
         body: stmt.rows.map(function (row) {
-          return [String(row.no), row.month, String(row.range), String(row.rate),
-            formatAmount(row.opening), formatAmount(row.maintenance), formatAmount(row.interest), formatAmount(row.closing)];
+          return [String(row.no), row.month, String(row.rate), formatAmount(row.maintenance), formatAmount(row.principal),
+            formatAmount(row.interest), formatAmount(row.interestSoFar), formatAmount(row.total)];
         }),
         foot: [
-          [{ content: "Totals for the period", colSpan: 5 }, formatAmount(stmt.totals.maintenance), formatAmount(stmt.totals.interest), ""],
-          [{ content: "Final amount at the end of the selected period", colSpan: 7 }, formatAmount(stmt.final)]
+          [{ content: "Totals for the period", colSpan: 3 }, formatAmount(stmt.totals.maintenance), "", formatAmount(stmt.totals.interest), "", ""],
+          [{ content: "Total due at the end of the selected period (unpaid maintenance + simple interest)", colSpan: 7 }, formatAmount(stmt.final)]
         ],
         styles: { fontSize: 8 },
         headStyles: { fillColor: [11, 61, 92] },
         footStyles: { fillColor: [243, 246, 248], textColor: [11, 61, 92] },
-        columnStyles: { 4: { halign: "right" }, 5: { halign: "right" }, 6: { halign: "right" }, 7: { halign: "right" } },
+        columnStyles: { 2: { halign: "right" }, 3: { halign: "right" }, 4: { halign: "right" }, 5: { halign: "right" }, 6: { halign: "right" }, 7: { halign: "right" } },
         margin: { left: 14, right: 14 }
       });
 
@@ -751,6 +790,7 @@
     $("calc-form").addEventListener("submit", onCalculate);
     $("add-range").addEventListener("click", onAddRange);
     $("range-list").addEventListener("click", onRangeListClick);
+    $("range-list").addEventListener("input", onRangeListInput);
     $("disclaimer-cancel").addEventListener("click", closeDisclaimer);
     $("disclaimer-accept").addEventListener("click", onAcceptDisclaimer);
     document.addEventListener("keydown", function (event) {
